@@ -10,7 +10,7 @@ BUCKET = "beach-gcp-bucket"
 BLOB_IN = "yellow_trip/raw/yellow_tripdata_2025-10.parquet"
 
 # ถ้ารู้คอลัมน์ที่ต้องใช้ ให้ใส่ list เพื่อลด RAM/เวลา (แก้ชื่อคอลัมน์ตามไฟล์จริง)
-COLUMNS = ["tpep_pickup_datetime", "passenger_count", "trip_distance"]
+COLUMNS = ["VendorID","tpep_pickup_datetime", "passenger_count", "trip_distance"]
 
 SAMPLE_N = 1000
 
@@ -55,3 +55,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
